@@ -1,0 +1,1 @@
+![Workflow Completo de Trabalho.](https://github.com/dclimaites/devops-pipeline/blob/master/Docs/A%20Grana%20%C3%A9%20nossa%20Git%20Workflow.svg)
